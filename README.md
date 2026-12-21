@@ -10,6 +10,7 @@
 [![Live API](https://img.shields.io/badge/⚡_API-Cloudflare_Tunnel-22d3ee?style=for-the-badge)](https://todo-ultra-max.mantikafasi.dev/api/health)
 [![MCP Ready](https://img.shields.io/badge/🤖_MCP-Streamable_HTTP-10b981?style=for-the-badge)](https://todo-ultra-max.mantikafasi.dev/mcp)
 [![Docker](https://img.shields.io/badge/🐳_Docker-Zero_Exposed_Ports-0ea5e9?style=for-the-badge)](./docker-compose.yml)
+[![Vibe score](https://isvibecoded.com/api/badge?repo=tassak-dozu/todo-ultra-max)](https://isvibecoded.com/tassak-dozu/todo-ultra-max)
 
 **One shared board. Powered by AI™. Rewritten in Blazingly Fast Rust (`axum` + `tokio` + bundled SQLite). Zero GC pauses. Maximum aura.** 🔥🦀✨
 
