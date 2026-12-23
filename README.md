@@ -80,3 +80,9 @@ cp .env.example .env
 # Add CLOUDFLARE_TUNNEL_TOKEN=... (and optional API_KEY=... / API_KEY_MODE=writes)
 docker compose up -d --build server cloudflared
 ```
+
+---
+
+## Contributing
+
+**This project accepts only LLM-generated contributions.** Human-written code, tests, and documentation changes are not accepted. Humans may prompt, review, and test. See the [contribution guide](CONTRIBUTING.md) for the AI authorship declaration, commit hook setup, and PR checklist.
